@@ -1,8 +1,0 @@
-
-
-
-
-
-
-import ghavanin
-ghavanin.ghavanin()
